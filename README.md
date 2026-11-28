@@ -10,7 +10,7 @@
 
 ## 🎯 Sobre Mí
 
-> *"Transformando ideas en soluciones tecnológicas escalables desde 2008"*
+> *"Transformando ideas en soluciones tecnológicas escalables desde 2003"*
 
 Ingeniero en Computación con **más de 20 años de experiencia full stack**, especializado en arquitectura de soluciones robustas y escalables. Mi enfoque combina excelencia técnica con visión estratégica de negocio gracias a mi doble formación en Comunicación Social.
 
@@ -285,8 +285,8 @@ graph LR
 ```mermaid
 timeline
     title Mi Evolución Profesional
-    2008 : Inicio en Programación
-         : Ing. en Computación
+    2003 : Inicio en Programación
+    2008 : Ing. en Computación
     2015 : Lic. Comunicación Social
          : Doble formación técnica-estratégica
     2017 : Ejecutivo Tecnológico
