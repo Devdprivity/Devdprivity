@@ -2,7 +2,7 @@
 
 # 👋 Hola, soy David José Badell Cabrera
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=Arquitecto+de+Software+%F0%9F%9A%80;Especialista+en+Automatizaci%C3%B3n+%E2%9A%A1;Full+Stack+Developer+%F0%9F%92%BB;7%2B+A%C3%B1os+de+Experiencia)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=2E9EF7&center=true&vCenter=true&width=800&lines=Arquitecto+de+Software+%F0%9F%9A%80;Especialista+en+Automatizaci%C3%B3n+%E2%9A%A1;Full+Stack+Developer+%F0%9F%92%BB;20%2B+A%C3%B1os+de+Experiencia)](https://git.io/typing-svg)
 
 </div>
 
@@ -12,11 +12,11 @@
 
 > *"Transformando ideas en soluciones tecnológicas escalables desde 2008"*
 
-Ingeniero en Computación con **más de 7 años de experiencia full stack**, especializado en arquitectura de soluciones robustas y escalables. Mi enfoque combina excelencia técnica con visión estratégica de negocio gracias a mi doble formación en Comunicación Social.
+Ingeniero en Computación con **más de 20 años de experiencia full stack**, especializado en arquitectura de soluciones robustas y escalables. Mi enfoque combina excelencia técnica con visión estratégica de negocio gracias a mi doble formación en Comunicación Social.
 
 🔹 **Especialidades:** Microservicios • APIs REST • Automatización • DevOps
 🔹 **Ubicación:** Chile 🇨🇱 (Residencia Definitiva)
-🔹 **Experiencia:** Programación desde 2008 | Profesional desde 2017
+🔹 **Experiencia:** En el desarrollo desde 2003 (20+ años)
 
 ---
 
@@ -26,7 +26,7 @@ Ingeniero en Computación con **más de 7 años de experiencia full stack**, esp
 
 [![Email](https://img.shields.io/badge/Email-davidbadell42%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidbadell42@gmail.com)
 [![Phone](https://img.shields.io/badge/Tel%C3%A9fono-%2B56%20937871331-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+56937871331)
-[![Location](https://img.shields.io/badge/Ubicaci%C3%B3n-La%20Cisterna%2C%20Chile-FF6B6B?style=for-the-badge&logo=google-maps&logoColor=white)](https://maps.google.com)
+[![Location](https://img.shields.io/badge/Ubicaci%C3%B3n-San%20Miguel%2C%20Chile-FF6B6B?style=for-the-badge&logo=google-maps&logoColor=white)](https://maps.google.com)
 
 </div>
 
@@ -321,7 +321,7 @@ Mi doble formación me permite:
 
 [![Available](https://img.shields.io/badge/Disponible_para-Proyectos_Remotos_&_Presenciales-00C853?style=for-the-badge&logo=handshake&logoColor=white)](mailto:davidbadell42@gmail.com)
 
-**📍 Ubicación:** General Freire 80, La Cisterna, Chile
+**📍 Ubicación:** San Miguel, Santiago, Chile
 **🕒 Zona Horaria:** GMT-3 (Chile)
 **💼 Modalidad:** Presencial • Remoto • Híbrido
 
