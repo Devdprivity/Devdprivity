@@ -340,6 +340,8 @@ Mi doble formación me permite:
 
 ⭐️ **¿Te gustó mi perfil? ¡Dale una estrella a mis repositorios!** ⭐️
 
+<sub>Última actualización: noviembre 2026</sub>
+
 ![Profile Views](https://komarev.com/ghpvc/?username=Devdprivity&color=2E9EF7&style=for-the-badge&label=VISITAS+AL+PERFIL)
 
 </div>
